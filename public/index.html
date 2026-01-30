@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Express App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .api-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .api-info h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        .endpoint {
+            background: white;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 3px solid #667eea;
+        }
+        code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        .badge.post { background: #28a745; color: white; }
+        .badge.get { background: #17a2b8; color: white; }
+        .badge.put { background: #ffc107; color: black; }
+        .badge.delete { background: #dc3545; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 My Express App</h1>
+        <p>Welcome to the Express.js REST API with JWT authentication and role-based access control.</p>
+        <p>This is a placeholder page. The API is running and ready to accept requests.</p>
+        
+        <div class="api-info">
+            <h2>API Endpoints</h2>
+            
+            <div class="endpoint">
+                <span class="badge post">POST</span>
+                <code>/api/admin/auth/register</code>
+                <p>Register new admin</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge post">POST</span>
+                <code>/api/admin/auth/login</code>
+                <p>Admin login</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge post">POST</span>
+                <code>/api/user/auth/register</code>
+                <p>Register new user</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge post">POST</span>
+                <code>/api/user/auth/login</code>
+                <p>User login</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge get">GET</span>
+                <code>/api/user/profile</code>
+                <p>Get authenticated user profile (Protected)</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge get">GET</span>
+                <code>/api/products</code>
+                <p>Get all products (Admin only)</p>
+            </div>
+            
+            <div class="endpoint">
+                <span class="badge post">POST</span>
+                <code>/api/products</code>
+                <p>Create new product (Admin only)</p>
+            </div>
+        </div>
+        
+        <p style="margin-top: 20px; text-align: center;">
+            <strong>API Documentation:</strong> See README.md for complete documentation
+        </p>
+    </div>
+</body>
+</html>
